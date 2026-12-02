@@ -93,176 +93,314 @@
 						<!-- CV -->
 							<article id="cv">
 								<h2 class="major">Curriculum Vitae</h2>
-								<h3> Education & Employment </h3>
-								<p> 
+
 								<style>
-								.cv-item {
+								#cv .cv-item {
 								  display: grid;
-								  grid-template-columns: 10ch auto; /* width for dates */
-								  column-gap: 0.5em;
+								  grid-template-columns: 13ch 1fr; /* width for dates */
+								  column-gap: 1em;
+								  margin-bottom: 1.25em;
 								}
-								.cv-item .date {
+								#cv .cv-item .date {
 								  text-align: right;
 								  white-space: nowrap;
 								}
+								#cv .cv-item .what { display: block; }
+								#cv .cv-item .detail {
+								  display: block;
+								  font-style: italic;
+								  font-size: 0.9em;
+								  opacity: 0.85;
+								}
+								#cv .cv-entry { margin-bottom: 1.25em; }
+								#cv .cv-entry .meta { display: block; }
+								#cv .cv-entry .title {
+								  display: block;
+								  font-style: italic;
+								  font-size: 0.9em;
+								  opacity: 0.85;
+								}
+								#cv h4 { margin: 1.5em 0 0.75em 0; }
+								#cv ul.cv-list { margin-bottom: 1em; }
+								#cv section { margin-bottom: 3em; }
+								@media screen and (max-width: 480px) {
+								  #cv .cv-item { grid-template-columns: 1fr; }
+								  #cv .cv-item .date { text-align: left; font-weight: bold; }
+								}
 								</style>
-								
+
+								<!-- Education -->
+								<section>
+								<h3>Education</h3>
+
+								<div class="cv-item">
+								  <span class="date">2023 – present</span>
+								  <span>
+									<span class="what"><strong>PhD in Astronomy</strong> @ <a href="https://www.uni-heidelberg.de/de">Heidelberg University, Germany</a></span>
+									<span class="detail">Thesis: “From resolved HII regions to the Galactic metallicity gradient: Insights from SDSS-V LVM”</span>
+									<span class="detail">Supervisor: Dr. Kathryn Kreckel</span>
+								  </span>
+								</div>
+
+								<div class="cv-item">
+								  <span class="date">2021 – 2023</span>
+								  <span>
+									<span class="what"><strong>M.Sc. in Physics</strong> (Focus: Astronomy) @ <a href="https://www.uni-heidelberg.de/de">Heidelberg University, Germany</a></span>
+									<span class="detail">Graduated: July 28, 2023</span>
+									<span class="detail">Thesis: “Thick and thin disk formation and evolution in eight late-type galaxies”</span>
+									<span class="detail">Supervisors: Dr. Francesca Pinna &amp; Dr. Nadine Neumayer</span>
+								  </span>
+								</div>
+
+								<div class="cv-item">
+								  <span class="date">2017 – 2021</span>
+								  <span>
+									<span class="what"><strong>B.Sc. in Physics</strong> @ <a href="https://www.uni-heidelberg.de/de">Heidelberg University, Germany</a></span>
+									<span class="detail">Graduated: August 7, 2021</span>
+									<span class="detail">Thesis: “The disk structure of the spiral galaxy NGC 3501”</span>
+									<span class="detail">Supervisors: Dr. Francesca Pinna &amp; Dr. Nadine Neumayer</span>
+								  </span>
+								</div>
+
+								<div class="cv-item">
+								  <span class="date">2008 – 2017</span>
+								  <span>
+									<span class="what"><strong>High-School Diploma</strong> @ Gauss-Gymnasium Worms, Germany</span>
+									<span class="detail">Graduated: March 30, 2017</span>
+								  </span>
+								</div>
+								</section>
+
+								<!-- Research Interests -->
+								<section>
+								<h3>Research Interests</h3>
+								<p>Galaxy evolution, ionized ISM physics and abundances, temperature inhomogeneities, HII regions, star formation, stellar populations, late-type galaxies, optical integral-field spectroscopy</p>
+								</section>
+
+								<!-- Teaching & Initiatives -->
+								<section>
+								<h3>Teaching &amp; Initiatives</h3>
+
+								<div class="cv-item">
+								  <span class="date">2024 – 2025</span>
+								  <span>
+									<span class="what"><strong>Tutor &amp; Night Assistant</strong> @ Landessternwarte Heidelberg, Germany</span>
+									<span class="detail">For the student practical course <a href="https://www.lsw.uni-heidelberg.de/users/jheidt/praktikum/">“Astrolab”</a> at the 70 cm telescope</span>
+								  </span>
+								</div>
+
+								<div class="cv-item">
+								  <span class="date">2026 – present</span>
+								  <span>
+									<span class="what"><strong>PhD Student Representative</strong> @ <a href="https://zah.uni-heidelberg.de/welcome">ZAH</a>, Germany</span>
+								  </span>
+								</div>
+								</section>
+
+								<!-- Skills -->
+								<section>
+								<h3>Skills</h3>
+
+								<h4>Languages</h4>
+								<ul class="cv-list">
+								  <li>English (fluent)</li>
+								  <li>German (native)</li>
+								  <li>Latin (basic)</li>
+								</ul>
+
+								<h4>Computational</h4>
+								<ul class="cv-list">
+								  <li><strong>Programming &amp; Typesetting:</strong> Python, HTML, Mathematica, LaTeX, Microsoft Office</li>
+								  <li><strong>Packages:</strong> NumPy, SciPy, Astropy, Matplotlib, Pandas, pPXF, VorBin, PyNeb</li>
+								  <li><strong>Machine Learning:</strong> PyTorch (basic), JAX (basic), Scikit-learn (basic)</li>
+								  <li><strong>Software &amp; Data Reduction:</strong> DS9, QFitsView, Topcat, LVM DRP, LVM DAP</li>
+								</ul>
+								</section>
+
+								<!-- Talks & Posters -->
+								<section>
+								<h3>Talks &amp; Posters</h3>
+
+								<div class="cv-entry">
+								  <span class="meta">Contributed flash talk &amp; poster | <a href="https://fys.kuleuven.be/ster/events/conferences/2026/sdss-v-collaboration-meeting-2026" target="_blank" rel="noopener noreferrer">SDSS-V Collaboration Meeting</a> | Leuven, Belgium 2026</span>
+								  <span class="title">“Bridging galactic and extragalactic metallicity scales: From the resolved Trifid Nebula to the Galactic metallicity gradient”</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Contributed talk | <a href="https://eas.unige.ch/EAS2026/" target="_blank" rel="noopener noreferrer">EAS Annual Meeting, SS7: Mind the Gap</a> | Lausanne, Switzerland 2026</span>
+								  <span class="title">“Bridging Galactic and extragalactic metallicity scales”</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Talk | <a href="https://eas.unige.ch/EAS2026/" target="_blank" rel="noopener noreferrer">EAS Annual Meeting, SS39: Early Career Astronomers</a> | Lausanne, Switzerland 2026</span>
+								  <span class="title">“Welcoming Early Career Astronomers to (their first) EAS”</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Contributed talk | <a href="https://ifs.astroscu.unam.mx/LVM_SM2026/" target="_blank" rel="noopener noreferrer">SDSS-V LVM Science Meeting</a> | La Laguna, Tenerife, Spain 2026</span>
+								  <span class="title">“Bridging Galactic and extragalactic metallicity scales”</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Contributed talk | <a href="https://sdss.github.io/meeting-2025/" target="_blank" rel="noopener noreferrer">SDSS-V Collaboration Meeting</a> | Heidelberg, Germany 2025</span>
+								  <span class="title">“Resolving physical conditions in star-forming regions with SDSS-V LVM”</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Contributed flash talk &amp; poster | <a href="https://www.stsci.edu/contents/events/stsci/2025/may/inter-stellar-harnessing-the-intersection-between-stars-and-the-interstellar-medium" target="_blank" rel="noopener noreferrer">STScI Spring Symposium, Inter+Stellar</a> | Baltimore, USA 2025</span>
+								  <span class="title">“Resolving physical conditions in the Trifid Nebula with SDSS-V LVM”</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Colloquium talk | <a href="https://zah.uni-heidelberg.de/talks-seminars-events" target="_blank" rel="noopener noreferrer">ARI Institute Colloquium</a> | Heidelberg, Germany 2025</span>
+								  <span class="title">“Relatively young thick disks in star-forming late-type galaxies”</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Contributed flash talk &amp; poster | <a href="https://www2.mpia-hd.mpg.de/homes/hhsf/24/index.php" target="_blank" rel="noopener noreferrer">Heidelberg-Harvard SF Workshop</a> | Heidelberg, Germany 2024</span>
+								  <span class="title">“Resolving physical conditions in the Trifid Nebula with SDSS-V LVM”</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Contributed talk | <a href="https://sdss.github.io/meeting2024/" target="_blank" rel="noopener noreferrer">SDSS-V Collaboration Meeting</a> | Las Cruces, USA 2024</span>
+								  <span class="title">“Resolving physical conditions in the Trifid Nebula with SDSS-V LVM”</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Contributed talk | <a href="https://extragalactic-milkyways.org/" target="_blank" rel="noopener noreferrer">Linking the Galactic and Extragalactic</a> | Wollongong, Australia 2022</span>
+								  <span class="title">“The vertical structure of NGC 3501 – First stages of the formation of a thin metal-rich disk”</span>
+								</div>
+								</section>
+
+								<!-- Services -->
+								<section>
+								<h3>Services</h3>
+
+								<h4>Observations with optical telescopes</h4>
+								<ul class="cv-list">
+								  <li>5 nights with the 70 cm telescope at Landessternwarte Heidelberg, Germany</li>
+								  <li>30+ remote nights with the SDSS-V LVM survey telescope located at Las Campanas Observatory, Chile</li>
+								</ul>
+
+								<h4>Organization at Science Meetings</h4>
+								<ul class="cv-list">
+								  <li><a href="https://ifs.astroscu.unam.mx/LVM_SM2026/" target="_blank" rel="noopener noreferrer">SDSS-V LVM Science Meeting</a> (La Laguna, Tenerife, Spain 2026): Chairing “LVM HII Regions” Discussion Session</li>
+								  <li>Astronomers Convention (Heidelberg, Germany 2026): Organizing Committee member</li>
+								  <li><a href="https://eas.unige.ch/EAS2026/" target="_blank" rel="noopener noreferrer">EAS Annual Meeting</a> (Lausanne, Switzerland 2026): Scientific Organizing Committee chair of the Special Session “Early Career Astronomers and their supporters”</li>
+								</ul>
+
+								<h4>Outreach</h4>
+								<ul class="cv-list">
+								  <li>Social Media Manager of SDSS-V LVM’s Bluesky account (<a href="https://bsky.app/profile/localvolumemapper.bsky.social" target="_blank" rel="noopener noreferrer">@localvolumemapper.bsky.social</a>)</li>
+								</ul>
+								</section>
+
+								<!-- Press Releases -->
+								<section>
+								<h3>Press Releases</h3>
+								<div class="cv-entry">
+								  <span class="meta"><a href="https://www.sdss.org/local-volume-mapper-release-20/" target="_blank" rel="noopener noreferrer"><em>“Cosmic Mayhem in High Definition: The Local Volume Mapper Unveils Hyperspectral Maps of Galactic Nurseries”</em></a></span>
+								  <span class="title">SDSS-V Press Release 2026</span>
+								</div>
+								</section>
+
+								<!-- Publications -->
+								<section>
+								<h3>Publications</h3>
 								<p>
-								  <div class="cv-item">
-								    <span class="date">2023 – now:</span>
-								    <span>PhD in Astrophysics @ <a href="https://www.uni-heidelberg.de/de">Heidelberg University, Germany</a></span>
-								  </div>
-								
-								  <div class="cv-item">
-								    <span class="date"></span>
-								    <span>2026: PhD-Student Representative @ <a href="https://zah.uni-heidelberg.de/welcome">ZAH</a></span>
-								  </div>
-								
-								  <div class="cv-item">
-								    <span class="date"></span>
-								    <span>2026: SOC-chair of “Early Career Astronomers and their supporters” Session @ <a href="https://eas.unige.ch/EAS2026/">EAS 2026</a></span>
-								  </div>
-								
-								  <div class="cv-item">
-								    <span class="date">2021 – 2023:</span>
-								    <span>Research Assistant (student position) @ <a href="https://www.mpia.de/de">Max-Planck-Institut für Astronomie</a></span>
-								  </div>
-								
-								  <div class="cv-item">
-								    <span class="date">2021 – 2023:</span>
-								    <span>Master of Science @ <a href="https://www.uni-heidelberg.de/de">Heidelberg University, Germany</a></span>
-								  </div>
-								
-								  <div class="cv-item">
-								    <span class="date">2017 – 2021:</span>
-								    <span>Bachelor of Science @ <a href="https://www.uni-heidelberg.de/de">Heidelberg University, Germany</a></span>
-								  </div>
-								
-								  <div class="cv-item">
-								    <span class="date">2016 – 2019:</span>
-								    <span>Service Staff (part-time) @ Ruderhaus GmbH, Worms, Germany</span>
-								  </div>
-								
-								  <div class="cv-item">
-								    <span class="date">2016:</span>
-								    <span>Internship (2 weeks) @ <a href="https://www.mpia.de/de">Max-Planck-Institut für Astronomie</a></span>
-								  </div>
-								
-								  <div class="cv-item">
-								    <span class="date">2014:</span>
-								    <span>Internship (1 week) @ <a href="https://www.mpia.de/de">Max-Planck-Institut für Astronomie</a></span>
-								  </div>
+								  Total number of refereed publications: 10 (3 first author) | ORCID: <a href="https://orcid.org/0000-0002-8883-6018" target="_blank" rel="noopener noreferrer">0000-0002-8883-6018</a><br>
+								  All publications are accessible through <a href='https://scixplorer.org/search?d=astrophysics&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22)&p=1&q=author%3A%22sattler%2C+natascha%22&sort=score+desc&sort=date+desc' target="_blank" rel="noopener noreferrer">SciX</a>.
 								</p>
-								<br>
-								<br>	
-								<h3> Teaching </h3>
-								<p> Tutor & Night Assistant @ Landessternwarte Heidelberg <br>
-									for the <a href="https://www.lsw.uni-heidelberg.de/users/jheidt/praktikum/">“Astrolab” student practical course</a> (70 cm telescope) <br>
-									Summer Term 2024 & Winter Term 2024/25 </p>
-								<br>
-								<br>
-								<h3> Talks & Posters </h3>	
-								<p>
-									Poster and Flash Talk on "Briging galactic and extragalactic metallicity scales: From the resolved Trifid nebula to the galactic metallicity gradient"<br>
-								  @ "<em>SDSS-V Collaboration Meeting</em>"<br>
-								  12 - 17 Jul 2026, Leuven, Belgium<br>
-								  <a href="https://fys.kuleuven.be/ster/events/conferences/2026/sdss-v-collaboration-meeting-2026" target="_blank" rel="noopener noreferrer">https://fys.kuleuven.be/ster/events/conferences/2026/sdss-v-collaboration-meeting-2026
-								  </a>
-								</p>
-								<p>
-									Talk on "Briging galactic and extragalactic metallicity scales: From the resolved Trifid nebula to the galactic metallicity gradient"<br>
-								  @ "<em>EAS Annual Meeting 2026, SS7 "Mind the Gap: Bridging resolved and unresolved HII regions in star-forming galaxies"</em>"<br>
-								  29 Jun - 3 Jul 2026, Lausanne, Switzerland<br>
-								  <a href="https://eas.unige.ch/EAS2026/index.jsp" target="_blank" rel="noopener noreferrer">
-								    https://eas.unige.ch/EAS2026/
-								  </a>
-								</p>
-								<p>
-									Talk on "Welcoming Early Career Astronomers to (their first) EAS"<br>
-								  @ "<em>EAS Annual Meeting 2026, SS39 "Early Career astronomers and their supporters"</em>"<br>
-								  29 Jun - 3 Jul 2026, Lausanne, Switzerland<br>
-								  <a href="https://eas.unige.ch/EAS2026/index.jsp" target="_blank" rel="noopener noreferrer">
-								    https://eas.unige.ch/EAS2026/
-								  </a>
-								</p>
-								<p>
-									Talk on "Briging galactic and extragalactic metallicity scales: From the resolved Trifid nebula to the galactic metallicity gradient"<br>
-								  @ "<em>SDSS-V LVM Science Meeting</em>"<br>
-								  9 – 14 Mar 2026, La Laguna, Tenerife, Spain<br>
-								  <a href="https://ifs.astroscu.unam.mx/LVM_SM2026/" target="_blank" rel="noopener noreferrer">
-								    https://ifs.astroscu.unam.mx/LVM_SM2026/
-								  </a>
-								</p>
-								<p>
-									Talk on "Resolving physical conditions in star-forming regions with SDSS-V LVM"<br>
-								  @ "<em>SDSS-V Collaboration Meeting</em>"<br>
-								  2 – 6 Jun 2025, Heidelberg, Germany<br>
-								  <a href="https://sdss.github.io/meeting-2025/" target="_blank" rel="noopener noreferrer">
-								    https://sdss.github.io/meeting-2025/
-								  </a>
-								</p>
-								<p>
-								  Poster and Flash Talk on "Resolving physical conditions in the Trifid nebula with SDSS-V LVM"<br>
-								  @ "<em>Inter+Stellar: Harnessing the Intersection Between Stars and the Interstellar Medium</em>"<br>
-								  12 – 16 May 2025, Baltimore, USA<br>
-								  <a href="https://www.stsci.edu/contents/events/stsci/2025/may/inter-stellar-harnessing-the-intersection-between-stars-and-the-interstellar-medium" target="_blank" rel="noopener noreferrer">
-								    https://www.stsci.edu/contents/events/stsci/2025/may/inter-stellar-harnessing-the-intersection-between-stars-and-the-interstellar-medium
-								  </a>
-								</p>
-								<p>
-									Talk on "Relatively young thick discs in star-forming late-type galaxies"<br>
-								  @ "<em>ARI Institute Colloquium</em>"<br>
-								  23 Jan 2025, Heidelberg, Germany<br>
-								  <a href="https://zah.uni-heidelberg.de/talks-seminars-events" target="_blank" rel="noopener noreferrer">
-								    https://zah.uni-heidelberg.de/talks-seminars-events
-								  </a>
-								</p>
-								<p> 
-									Poster and Flash Talk on "Resolving physical conditions in the Trifid nebula with SDSS-V LVM"<br>
-								  @ "<em>Heidelberg–Harvard Star Formation Workshop</em>"<br>
-								  3 – 6 Dec 2024, Heidelberg, Germany<br>
-								  <a href="https://www2.mpia-hd.mpg.de/homes/hhsf/24/index.php" target="_blank" rel="noopener noreferrer">
-								    https://www2.mpia-hd.mpg.de/homes/hhsf/24/index.php
-								  </a>
-								</p>
-								<p>
-									Talk on "Resolving physical conditions in the Trifid nebula with SDSS-V LVM"<br>
-								  @ "<em>SDSS-V Collaboration Meeting</em>"<br>
-								  3 – 7 Jun 2024, Las Cruces, USA<br>
-								  <a href="https://sdss.github.io/meeting2024/" target="_blank" rel="noopener noreferrer">
-								    https://sdss.github.io/meeting2024/
-								  </a>
-								</p>
-								<p>
-									Talk on "The vertical structure of the spiral galaxy NGC 3501 - First stages of the formation of a thin metal-rich disk"<br>
-								  @ "<em>Linking the Galactic and Extragalactic: Stellar Dynamics and Stellar Populations of the Milky Way and its Siblings</em>"<br>
-								  28 Nov – 2 Dec 2022, Wollongong, Australia<br>
-								  <a href="https://extragalactic-milkyways.org/" target="_blank" rel="noopener noreferrer">
-								    https://extragalactic-milkyways.org/
-								  </a>
-								</p>
-								
-								<br>
-								<br>
-								<h3> Publications </h3>
-								<p> <strong>First Author</strong> <br>
-									<br>
-									“<em>SDSS-V LVM: Resolving Physical Conditions in the Trifid Nebula</em>” <br>
-									Sattler, Natascha et al. (2026) <br>
-									<a href="https://www.aanda.org/articles/aa/full_html/2026/02/aa58091-25/aa58091-25.html"> Astronomy & Astrophysics, Volume 706, A81, 17 pp. </a>
-									<br>
-									<br>
-									“<em>Relatively young thick disks in star-forming late-type galaxies</em>” <br>
-									Sattler, Natascha et al. (2025) <br>
-									<a href="https://www.aanda.org/articles/aa/full_html/2025/06/aa52528-24/aa52528-24.html"> Astronomy & Astrophysics, Volume 698, A235, 25 pp. </a>
-									<br>
-									<br>
-									“<em>The vertical structure of the spiral galaxy NGC 3501: first stages of the formation of a thin metal-rich disc</em>” <br>
-									Sattler, Natascha et al. (2023) <br>
-									<a href="https://academic.oup.com/mnras/article/520/2/3066/7008533"> Monthly Notices of the Royal Astronomical Society, Volume 520, Issue 2, pp.3066-3079 </a>
-								</p>
-								<p>Find here <a href='https://scixplorer.org/search?d=astrophysics&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq=%7B%21type%3Daqp+v%3D%24fq_property%7D&fq_database=(database%3A"Astronomy")&fq_property=(property%3A"refereed")&p=1&q=author%3A"sattler%2C+natascha"&sort=score+desc&sort=date+desc'>all my refereed Articles on SciX</a>.</p>
-								
+
+								<h4>First Author</h4>
+
+								<div class="cv-entry">
+								  <span class="meta">Sattler, Natascha et al. (in prep.)</span>
+								  <span class="title">“SDSS-V LVM: Strong-line abundance diagnostics create artificial gradients in spatially resolved HII regions”</span>
+								  <span class="meta">To be submitted to A&amp;A</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Sattler, Natascha et al. (2026)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2026A%26A...706A..81S/abstract" target="_blank" rel="noopener noreferrer">“SDSS-V LVM: Resolving physical conditions in the Trifid Nebula”</a></span>
+								  <span class="meta">Astronomy &amp; Astrophysics, Volume 706, id.A81, 17 pp.</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Sattler, Natascha et al. (2025)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2025A%26A...698A.235S/abstract" target="_blank" rel="noopener noreferrer">“Relatively young thick disks in star-forming late-type galaxies”</a></span>
+								  <span class="meta">Astronomy &amp; Astrophysics, Volume 698, id.A235, 25 pp.</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Sattler, Natascha et al. (2023)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2023MNRAS.520.3066S/abstract" target="_blank" rel="noopener noreferrer">“The vertical structure of the spiral galaxy NGC 3501: First stages of the formation of a thin metal-rich disc”</a></span>
+								  <span class="meta">Monthly Notices of the Royal Astronomical Society, Volume 520, Issue 2, pp. 3066–3079</span>
+								</div>
+
+								<h4>Co-Author</h4>
+
+								<div class="cv-entry">
+								  <span class="meta">Blanc, Guillermo A.; …; Sattler, Natascha et al. (2026)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2026arXiv261031936B/abstract" target="_blank" rel="noopener noreferrer">“The SDSS-V Local Volume Mapper (LVM): Technical Overview”</a></span>
+								  <span class="meta">eprint arXiv:2610.31936, submitted to AJ</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">SDSS Collaboration; …; Sattler, Natascha et al. (2026)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2026ApJS..285....9S/abstract" target="_blank" rel="noopener noreferrer">“The Nineteenth Data Release of the Sloan Digital Sky Survey”</a></span>
+								  <span class="meta">The Astrophysical Journal Supplement Series, Volume 285, Issue 1, id.9, 39 pp.</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Mendez-Delgado, J. Eduardo; …; Sattler, Natascha et al. (2026)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2026arXiv260707973M/abstract" target="_blank" rel="noopener noreferrer">“There is no single density: star-forming regions and galaxies hold more dense ionized gas than long assumed”</a></span>
+								  <span class="meta">eprint arXiv:2607.07973, submitted to Nature</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">SDSS Collaboration; …; Sattler, Natascha et al. (2026)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2026arXiv260726149S/abstract" target="_blank" rel="noopener noreferrer">“The Twentieth Data Release of the Sloan Digital Sky Survey: First All-Sky BOSS Spectra, eROSITA-SDSS-V Mapper Coordinated Observations, and a Preview of the Local Volume Mapper”</a></span>
+								  <span class="meta">eprint arXiv:2607.26149, submitted to ApJS</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Kreckel, K.; …; Sattler, Natascha et al. (2026)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2026A%26A...710A.205K/abstract" target="_blank" rel="noopener noreferrer">“SDSS-V LVM: Verifying what, and where, the ‘Galactic center lobe’ is”</a></span>
+								  <span class="meta">Astronomy &amp; Astrophysics, Volume 710, id.A205, 14 pp.</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Singh, Amrita; …; Sattler, Natascha et al. (2026)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2026ApJ..1001..238S/abstract" target="_blank" rel="noopener noreferrer">“SDSS-V LVM: A Spatially Resolved Study of the Physical Conditions and the Chemical Abundance Discrepancy in the Lagoon Nebula (M 8)”</a></span>
+								  <span class="meta">The Astrophysical Journal, Volume 1001, Issue 2, id.238, 30 pp.</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Martinez-Hernandez, I. Rafael; …; Sattler, Natascha et al. (2026)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2026MNRAS.546ag149M/abstract" target="_blank" rel="noopener noreferrer">“The DESIRED temperature–metallicity relations in star-forming regions: probing the Galactic radial and azimuthal metallicity distributions”</a></span>
+								  <span class="meta">Monthly Notices of the Royal Astronomical Society, Volume 546, Issue 4, id.stag149, 19 pp.</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Kollmeier, Juna A.; …; Sattler, Natascha et al. (2026)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2026AJ....171...52K/abstract" target="_blank" rel="noopener noreferrer">“Sloan Digital Sky Survey. V. Pioneering Panoptic Spectroscopy”</a></span>
+								  <span class="meta">The Astronomical Journal, Volume 171, Issue 1, id.52, 46 pp.</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Drory, Niv; …; Sattler, Natascha et al. (2024)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2024AJ....168..198D/abstract" target="_blank" rel="noopener noreferrer">“The SDSS-V Local Volume Mapper (LVM): Scientific Motivation and Project Overview”</a></span>
+								  <span class="meta">The Astronomical Journal, Volume 168, Issue 5, id.198, 23 pp.</span>
+								</div>
+
+								<div class="cv-entry">
+								  <span class="meta">Kreckel, K.; …; Sattler, Natascha et al. (2024)</span>
+								  <span class="title"><a href="https://scixplorer.org/abs/2024A%26A...689A.352K/abstract" target="_blank" rel="noopener noreferrer">“SDSS-V Local Volume Mapper (LVM): A glimpse into Orion”</a></span>
+								  <span class="meta">Astronomy &amp; Astrophysics, Volume 689, id.A352, 13 pp.</span>
+								</div>
+								</section>
+
 							</article>
 
 						<!-- Contact -->
